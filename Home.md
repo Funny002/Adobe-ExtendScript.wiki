@@ -34,6 +34,7 @@
 
 #### 获取结果
 > 如何得到结果？
+>  
 这是一个问题也很简单，只需要在运行脚本里面在包装上一层，将内容和错误通过`CEP`生成一个`结果文件`，让模块去获取即可。
 
 ### 平台差异化(关键)
@@ -84,6 +85,7 @@ The pre-processed strings and scripts will be run by the `Adobe CEP` processing 
 
 #### Get Results
 > How do I get the results?
+>
 This is a very simple problem, just wrap a layer inside the runtime script to generate a `result file` with the content and errors through `CEP` and let the module get it.
 
 ### Platform differentiation (key)
