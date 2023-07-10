@@ -44,8 +44,10 @@
 > 解决方法：不在使用`exec`方法提供的回调，包装一个`Promise`然后去监听目录，在得到`结果文件`后结束`Promise`。  
 > 风险：因为`exec`进程没有结束，但是方法已经结束了，这样你的电脑就得到了一个 `无根的进程`，但是他会挂载在你的Node下直到软件`exec`启动或运行的软件结束进程。
 
-#
+# English
+
 Translated with www.DeepL.com/Translator (free version)
+
 Welcome to the `Adobe-ExtendScript` wiki!
 
 This wiki is mainly to help understand the core principle and logic, please jump to the location you need
